@@ -92,7 +92,7 @@ pj1/
 
 Gambar berikut memperlihatkan lingkungan simulasi robot menggunakan Gazebo Harmonic, visualisasi robot dan odometri menggunakan RViz2, serta hasil tangkapan kamera melalui rqt_image_view.
 
-![Simulasi Gazebo, RViz2, dan Kamera](docs/screenshots/simulasi-gazebo-rviz-camera.webp)
+![Simulasi Gazebo, RViz2, dan Kamera](docs/screenshots/simulasi-gazebo-rviz-camera.png)
 
 **Keterangan:**
 - Gazebo Harmonic digunakan untuk menjalankan lingkungan simulasi dan objek pengujian.
@@ -105,4 +105,4 @@ Gambar berikut memperlihatkan lingkungan simulasi robot menggunakan Gazebo Harmo
 
 Berikut merupakan dokumentasi lingkungan simulasi robot, objek yang digunakan, dan visualisasi melalui Gazebo Harmonic serta RViz2.
 
-![Dokumentasi Simulasi Gazebo dan RViz](docs/screenshots/simulasi-gazebo-rviz-camera.webp)
+![Dokumentasi Simulasi Gazebo dan RViz](docs/screenshots/simulasi-gazebo-rviz-camera.png)
