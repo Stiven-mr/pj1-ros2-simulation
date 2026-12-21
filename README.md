@@ -121,7 +121,8 @@ Dokumentasi berikut memperlihatkan proses pengambilan objek berdasarkan informas
 
 Video berikut memperlihatkan demonstrasi simulasi robot PJ1 menggunakan Gazebo Harmonic, navigasi otomatis, dan pemrosesan kamera.
 
-[▶ Tonton Video Demonstrasi Project 1](docs/videos/demo-pj1.webm)
+[demo-pj1.webm](https://github.com/user-attachments/assets/0d542efa-730f-4af1-887e-25f21013d570)
+
 
 ## 8. Deskripsi File
 
