@@ -109,6 +109,27 @@ Berikut merupakan hasil pengujian simulasi Gazebo Harmonic dengan kamera yang be
 
 ---
 
+### 7.3 Hasil Pengujian Pengambilan Objek
+
+Dokumentasi berikut memperlihatkan proses pengambilan objek berdasarkan informasi visual dari kamera.
+
+![Proses Capture Biru](docs/screenshots/hasil-capture-biru.png)
+
+![Hasil Capture Biru dan Hijau](docs/screenshots/hasil-capture-biru-hijau.png)
+
+### 7.4 Video Demonstrasi
+
+Video berikut memperlihatkan proses simulasi robot, navigasi otomatis, pengamatan kamera, dan hasil pengambilan objek.
+
+[▶ Lihat Video Demonstrasi Project 1](videos/demo-pj1.mp4)
+
+### 7.3 Video Demonstrasi
+
+Video berikut memperlihatkan demonstrasi simulasi robot PJ1 menggunakan Gazebo Harmonic, navigasi otomatis, dan pemrosesan kamera.
+
+[▶ Tonton Video Demonstrasi Project 1](docs/videos/demo-pj1.webm)
+
+
 ## 8. Deskripsi File
 
 | File | Fungsi |
