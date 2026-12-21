@@ -98,3 +98,11 @@ Gambar berikut memperlihatkan lingkungan simulasi robot menggunakan Gazebo Harmo
 - Gazebo Harmonic digunakan untuk menjalankan lingkungan simulasi dan objek pengujian.
 - RViz2 digunakan untuk memvisualisasikan model robot dan informasi odometri.
 - rqt_image_view digunakan untuk melihat gambar yang diterima dari kamera robot.
+
+## Dokumentasi Visual
+
+### Simulasi Gazebo Harmonic dan RViz2
+
+Berikut merupakan dokumentasi lingkungan simulasi robot, objek yang digunakan, dan visualisasi melalui Gazebo Harmonic serta RViz2.
+
+![Dokumentasi Simulasi Gazebo dan RViz](docs/screenshots/simulasi-gazebo-rviz-camera.webp)
