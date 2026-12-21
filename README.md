@@ -104,4 +104,4 @@ Gambar berikut memperlihatkan lingkungan simulasi robot menggunakan Gazebo Harmo
 
 Berikut merupakan hasil pengujian simulasi Gazebo Harmonic dengan kamera yang berhasil menampilkan objek pada lingkungan simulasi.
 
-![Hasil Pengujian Kamera](docs/screenshots/simulasi-gazebo-kamera-berhasil.png)
+!![Hasil Pengujian Kamera](docs/screenshots/simulasi-gazebo-kamera-berhasil.png)
